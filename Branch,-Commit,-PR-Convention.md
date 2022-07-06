@@ -23,7 +23,7 @@
   </ul>
 <h2>3. Commit Convention</h2>
   <ol>
-    <li>개발을 시작하기 전, 발행된 이슈에서 Assignee 를 꼭 가져가도록 합니다.</li>
+    <li>개발을 시작하기 전, 발행된 이슈에서 Assignees 를 꼭 가져가도록 합니다.</li>
     <li>
       커밋 메시지는 아래와 같이 '{type}: ' 으로 시작하도록 적습니다. (띄어쓰기는 다음과 같이 합니다. 'feat: ')
       <ul>
@@ -37,10 +37,8 @@
       </ul>
     </li>
     <li>커밋 메시지는 한글로 작성하며, 명사형으로 작성합니다.</li>
-      <code>ex) refactor: 인증 메소드를 수정합니다. (#132) --> (X)</code><br>
-      <code>ex) refactor: 인증 메소드 수정 (#132) --> (o)</code>
-      </code>
-    <li>커밋 메시지 마지막에는 어떤 것에 대한 작업인지 반드시 이슈 번호를 함께 적습니다. (위 예시 참고)</li>
+      <code>ex) refactor: 인증 메소드를 수정합니다. --> (X)</code><br>
+      <code>ex) refactor: 인증 메소드 수정 --> (o)</code>
     <li>메시지 마지막에 마침표는 붙이지 않습니다.</li>
   </ol>
 <h2>4. Pull Request Convention</h2>
@@ -63,7 +61,7 @@
       <li><b>feature -> develop : Squash Merge</b>, feature 브랜치에서는 오타 수정 등 작은 변경사항들에 대한 커밋도 있을 수 있으므로 Squash Merge 를 진행합니다.</li>
       <li><b>hotfix -> develop : Squash Merge</b>, Squash, Rebase 모두 사용할 수 있지만, 어디서 분기하였는지 확인이 용이하도록 Squash 로 통일하겠습니다.</li>
       <li><b>hotfix -> main : Squash Merge</b>, 위와 동일합니다.</li>
-      <li><b>develop -> main : Rebase Merge</b>, develop 의 변경사항을 main 에 반영할 때에는 새로운 커밋을 생성할 이유가 없으므로, 
+      <li><b>develop -> main : Rebase Merge</b>, develop 의 변경사항을 main 에 반영할 때에는 새로운 커밋을 생성할 이유가 없으므로
           main 으로 rebase 하며, tag 로 버전을 기록하도록 합니다.</li>
     </ul>
     </li>
