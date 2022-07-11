@@ -11,8 +11,15 @@
     <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/Branch,-Commit,-PR-Convention>💬 Branch, Commit, PR Convention</a></li>
     <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/Frontend-Convention>📱 Frontend</a></li>
     <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/Backend-Convention>📁 Backend</a></li>
-    <br>
   </ul>
+<details>
+  <summary>백엔드 회의록</summary>
+    <ul>
+      <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/22.07.08.-%EB%B0%B1%EC%97%94%EB%93%9C-1%EC%B0%A8-%ED%9A%8C%EC%9D%98>
+          22.07.08. 백엔드 1차 회의</a>
+      </li>
+    </ul>
+</details>
 <h2>개발 스프린트</h2>
   <ul>
     <li><a href=>🏃 1차 스프린트</a></li>
