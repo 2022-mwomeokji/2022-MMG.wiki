@@ -9,7 +9,7 @@
 <h2>개발 컨벤션</h2>
   <ul>
     <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/Branch,-Commit,-PR-Convention>💬 Branch, Commit, PR Convention</a></li>
-    <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/submodule-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0>:link: submodule 이용하기</a></li>
+    <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/submodule-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0>📝 submodule 이용하기</a></li>
     <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/Frontend-Convention>📱 Frontend</a></li>
     <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/Backend-Convention>📁 Backend</a></li>
   </ul>
