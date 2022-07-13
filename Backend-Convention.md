@@ -14,11 +14,12 @@
 <ul>
   <li><b>Entity - DTO 간 변환은 Service layer 에서 이루어지도록 합니다.</b></li>
   <li><a href=https://my-codinglog.tistory.com/52>1. DTO 를 사용해야 하는 이유</a> - by. Eddie / 이도원</li>
-  <li>2. DTO 는 어디서 변환해야 할까? (작성중)</a> - by. Eddie / 이도원</li>
 </ul>
-<h3 id="check2">2. DTO 매핑 방식</h3>
+<h3 id="check2">2. DTO 매핑 방식 (2022.07.13. 수정)</h3>
 <ul>
-  <li>회의 예정</li>
+  <li>DTO 는 Nested Class 로 관리하며, MapStruct 를 이용하여 매핑을 진행합니다.</li>
+  <li><a href=https://my-codinglog.tistory.com/53>DTO 는 어떻게 구성하고, 변환해야 할까?</a> - by.Eddie / 이도원</li>
+  <li><a href=https://my-codinglog.tistory.com/55>Nested Class 에 언제 static 을 붙여야 할까?</a> - by.Eddie / 이도원</li>
 </ul>
 <h3 id="check3">3. Directory Structure</h3>
 <ul>
