@@ -19,6 +19,6 @@
         22.07.08. 백엔드 1차 회의</a></li>
     <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/22.07.14.-%EB%B0%B1%EC%97%94%EB%93%9C-2%EC%B0%A8-%ED%9A%8C%EC%9D%98>
         22.07.14. 백엔드 2차 회의</a></li>
-    <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/22.07.18.-%EB%B0%B1%EC%97%94%EB%93%9C-3-1%EC%B0%A8-%ED%9A%8C%EC%9D%98>
+    <li><a href=https://github.com/2022-mwomeokji/2022-mwomeokji/wiki/22.07.18.-%EB%B0%B1%EC%97%94%EB%93%9C-3-(1)-%EC%B0%A8-%ED%9A%8C%EC%9D%98>
         22.07.18. 백엔드 3-1차 회의</li>
   </ul>
