@@ -28,7 +28,7 @@
           <li><a href=https://github.com/2022-mwomeokji/2022-MMG/wiki/22.07.21.-%EB%B0%B1%EC%97%94%EB%93%9C-3-(2)-%EC%B0%A8-%ED%9A%8C%EC%9D%98>
         22.07.21. 백엔드 3-2차 회의</li>
         </ul>
-      </detalis>
+      </details>
     </li>
     <li>
       <details>
@@ -39,6 +39,6 @@
           <li><a href=>
         22.07.28. 백엔드 4-2차 회의</li>
         </ul>
-      </detalis>
+      </details>
     </li>
   </ul>
