@@ -66,6 +66,7 @@ Then: 사후조건
 ```
 
   <li>Controller, Repository 슬라이스 테스트의 경우 <code>@WebMvcTest</code> 와 <code>@DataJpaTest</code> 어노테이션을 사용합니다.</li>
+  <li>Repository 테스트의 경우 <code>JpaRepository</code> 에서 기본적으로 제공해주는 <code>findById</code>, <code>findAll()</code>, <code>deleteById()</code> 등은 테스트하지 않습니다. 조금 더 복잡하게 작성된 쿼리 메소드, <code>@Query</code> 를 통해 작성된 JPQL 등 커스텀하게 추가된 메소드를 테스트합니다.</li>
   <li>Service 의 단위 테스트의 경우 <b>BDD Mockito</b> 를 이용하여 테스트합니다.</li>
 </ul>
 <h3 id="check7">7. Exception 처리 전략 (2022.07.28. 수정)</h3>
