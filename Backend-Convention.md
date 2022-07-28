@@ -1,12 +1,12 @@
 <h2>Backend Coding Convention (22.07.08. 회의)</h2>
 <ol>
   <li><a href=#check1>DTO 의 사용범위</a></li>
-  <li><a href=#check2>DTO 매핑 방식</a></li>
+  <li><a href=#check2>DTO 매핑 방식</a> (2022.07.13. 수정)</li>
   <li><a href=#check3>Directory Structure</a></li>
   <li><a href=#check4>Service Layer 패턴</a></li>
   <li><a href=#check5>의존성 주입</a></li>
-  <li><a href=#check6>테스트코드</a></li>
-  <li><a href=#check7>Exception 처리 전략</a></li>
+  <li><a href=#check6>테스트코드</a> (2022.07.28. 수정)</li>
+  <li><a href=#check7>Exception 처리 전략</a> (2022.07.28. 수정)</li>
   <li><a href=#check8>Backend 팀문화</a></li>
 </ol>
 <br>
@@ -41,15 +41,39 @@
 </ul>
 <h3 id="check6">6. 테스트코드 (2022.07.28. 수정)</h3>
 <ul>
-  <li>사용자 시나리오를 확인해보는 인수테스트, 서버에서의 동작을 확인해보는 단위테스트 둘로 나누어 진행</li>
-  <li>인수테스트 컨벤션</li>
-  <li>사용자 시나리오를 확인해보는 인수테스트, 서버에서의 동작을 확인해보는 단위테스트 둘로 나누어 진행</li>
-</ul>
-<h3 id="check7">7. Exception 처리 전략</h3>
-<ul>
-  <li>ExceptionResponse 라는 예외 통합 클래스를 만들어, 예외는 모두 해당 포맷으로 반환되도록 작성</li>
-  <li></li>
+  <li>사용자 시나리오를 확인해보는 <b>인수테스트</b>, 서버에서의 동작을 검증해보는 <b>단위테스트</b> 둘로 나누어 진행합니다.</li>
+  <li>
+    인수테스트 컨벤션
+    <ul>
+      <li><b>실제 사용자가 마주하게 될 상황</b>에 대해서만 테스트하도록 합니다. 
+          (잘못된 URI 요청 등 조금 더 엄격한 상황에 대한 테스트는 슬라이스 테스트에서 확인)</li>
+      <li>테스트 격리에 대해서는 다음을 참고 <a href=https://my-codinglog.tistory.com/entry/%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%93%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%93%9C%EC%97%90%EC%84%9C-Transactional-%EC%9D%98-%EB%8F%99%EC%9E%91%EA%B3%BC-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%A9%EB%A6%AC>
+         [테스트코드] 테스트코드에서 @Transactional 의 동작과 테스트 격리</a> - 에디/이도원</li>
+      <li>조금 더 자세한 정리는 다음을 참고 <a href=https://my-codinglog.tistory.com/entry/%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%93%9C-Spring-boot-ATDD-%EC%9D%B8%EC%88%98%ED%85%8C%EC%8A%A4%ED%8A%B8>
+          [테스트코드] Spring boot ATDD, 인수테스트</a> - 에디/이도원 </li>
 
+```
+< 인수테스트 시나리오 작성 기본 포맷 >
+Scenario: 시나리오(예시) 제목
+Given: 사전조건
+When: 발생해야하는 이벤트
+Then: 사후조건
+ - Then 검증 방법에 대해 적기
+
+< Test fixture 공통화 규칙 >
+1. 너무 어렵게 생각하지 말고 given / when / then 만 지켜서 테스트 메소드 작성
+2. 여러 테스트의 given 절을 묶을 수 있거나, 메소드로 분류하는 것이 더 깔끔해보인다면, 그 때 test fixture 을 따로 클래스로  분류하기
+```
+
+  <li>Controller, Repository 슬라이스 테스트의 경우 <code>@WebMvcTest</code> 와 <code>@DataJpaTest</code> 어노테이션을 사용합니다.</li>
+  <li>Service 의 단위 테스트의 경우 <b>BDD Mockito</b> 를 이용하여 테스트합니다.</li>
+</ul>
+<h3 id="check7">7. Exception 처리 전략 (2022.07.28. 수정)</h3>
+<ul>
+  <li>ExceptionResponse 라는 예외 통합 클래스를 만들어, 예외는 모두 해당 포맷으로 반환되도록 작성합니다.</li>
+  <li>예외에 대한 Http status, code , message 를 담는 Enum 클래스를 만들어 한 곳에서 관리하도록 합니다.</li>
+  <li>발생한 예외는 모두 GlobalExceptionHandler 클래스에 모이도록 하며, 해당 클래스에서 ExceptionResponse 에 적절히 매핑하여 예외를 반환하도록 합니다.</li>
+  <li>비즈니스 로직에서의 Exception 은 각 domain 의 exception 폴더 아래에 exception 클래스로 관리하며, 클래스 이름으로 한 눈에 예외 상황을 알 수 있도록 작성합니다.</li>
 </ul>
 <h3 id="check8"> 8. Backend 팀문화</h3>
 <ul>
