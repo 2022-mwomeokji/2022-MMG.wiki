@@ -36,7 +36,7 @@
         <ul>
           <li><a href=https://github.com/2022-mwomeokji/2022-MMG/wiki/22.07.25.-%EB%B0%B1%EC%97%94%EB%93%9C-4-(1)-%EC%B0%A8-%ED%9A%8C%EC%9D%98>
               22.07.25. 백엔드 4-1차 회의</li>
-          <li><a href=>
+          <li><a href=https://github.com/2022-mwomeokji/2022-MMG/wiki/22.07.28.-%EB%B0%B1%EC%97%94%EB%93%9C-4-(2)-%EC%B0%A8-%ED%9A%8C%EC%9D%98>
               22.07.28. 백엔드 4-2차 회의</li>
         </ul>
       </details>
